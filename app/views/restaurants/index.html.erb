@@ -1,0 +1,11 @@
+<%= render "nav" %>
+<div class="container mt-4">
+<% @restaurants.each do |restaurant| %>
+  <div class="row justify-content-center">
+    <div class="col-8 mb-3">
+      <h1 class="mb-1"><%= link_to restaurant.name, restaurant_path(restaurant.id) %></h1>
+      <p class="fs-4"><%= restaurant.category %></p>
+    </div>
+  </div>
+<% end %>
+</div>
